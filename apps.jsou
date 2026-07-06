@@ -1,16 +1,16 @@
 [
   {
-    "id": "calculator",
-    "name": "Orvi Kalkulačka",
-    "icon_url": "https://cdn-icons-png.flaticon.com/512/2344/2344132.png",
-    "category": "nástroje",
+    "id": "libre-wolf",
+    "name": "LibreWolf",
+    "icon_url": "https://librewolf.net/icon.svg",
+    "category": "internet",
     "featured": true,
-    "developer": "Orvi Team",
-    "version": "1.0.2",
-    "installed_version": "1.0.0",
-    "download_url": "https://github.com/uzivatel/repo/releases/download/v1.0.2/calc.orb",
-    "format": "orb",
-    "description": "Jednoduchá a rychlá kalkulačka upravená přímo pro prostředí Orvi OS."
+    "developer": "LibreWolf Community",
+    "version": "152.0.4-1",
+    "installed_version": "152.0.4-1",
+    "download_url": "https://dl.librewolf.net/librewolf/152.0.4-1/librewolf-152.0.4-1-windows-x86_64-setup.exe",
+    "format": "zip",
+    "description": "A custom and independent version of Firefox, with the primary goals of privacy, security and user freedom."
   },
   {
     "id": "text_editor",
